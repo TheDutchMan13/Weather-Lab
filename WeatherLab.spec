@@ -4,7 +4,7 @@ from PyInstaller.utils.hooks import copy_metadata
 
 datas = [('app.py', '.'), ('weatherlab', 'weatherlab'), ('static', 'static')]
 binaries = []
-hiddenimports = []
+hiddenimports = ['h11', 'uvicorn.protocols.http.h11_impl']
 datas += copy_metadata('streamlit')
 tmp_ret = collect_all('streamlit')
 datas += tmp_ret[0]; binaries += tmp_ret[1]; hiddenimports += tmp_ret[2]

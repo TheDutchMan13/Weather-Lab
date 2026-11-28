@@ -5,6 +5,13 @@ The first entry's version must match APP_VERSION in config.py (tests/test_whats_
 
 ENTRIES = [
     {
+        "version": "0.37.68",
+        "date": "November 28, 2026",
+        "items": [
+            "Fix: Weather Lab 0.37.67 could not start its server on some PCs (\"Weather Lab could not start its server\"). The web server now always uses its built-in parser, which is bundled with the app.",
+        ],
+    },
+    {
         "version": "0.37.67",
         "date": "November 26, 2026",
         "items": [

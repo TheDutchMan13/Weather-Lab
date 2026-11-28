@@ -48,6 +48,9 @@ def serve(port: int, host: str = "127.0.0.1") -> int:
     os.environ["STREAMLIT_BROWSER_GATHER_USAGE_STATS"] = "false"
     os.environ["STREAMLIT_SERVER_ENABLE_STATIC_SERVING"] = "true"  # serves static/ for the phone icon
     sys.path.insert(0, str(base_dir()))
+    # The packaged build can hold an empty "httptools" shell (0.37.67: uvicorn picked it and the server died).
+    # Hiding it makes uvicorn use its own built-in parser (h11), which is bundled and always works.
+    sys.modules["httptools"] = None
     from streamlit.web import cli
 
     from weatherlab import api, keepalive
