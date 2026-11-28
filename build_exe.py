@@ -21,6 +21,8 @@ args = [
     "--collect-all", "keyring",
     "--collect-all", "plyer",
     "--collect-all", "openpyxl",
+    "--hidden-import", "h11",
+    "--hidden-import", "uvicorn.protocols.http.h11_impl",
     "--add-data", "app.py;.",
     "--add-data", "weatherlab;weatherlab",
     "--add-data", "static;static",

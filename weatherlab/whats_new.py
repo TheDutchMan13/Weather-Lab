@@ -5,6 +5,11 @@ The first entry's version must match APP_VERSION in config.py (tests/test_whats_
 
 ENTRIES = [
     {
+        "version": "0.37.69",
+        "date": "November 28, 2026",
+        "items": [
+            "Fix: on History, the daily high / low strip no longer runs the numbers together on a smaller window. Each day shows the high over the low, and the strip wraps to fit.",
+            "The installer build now starts the finished app and checks that it answers before anything is published.",
         "version": "0.37.68",
         "date": "November 28, 2026",
         "items": [

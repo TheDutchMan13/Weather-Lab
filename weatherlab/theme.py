@@ -469,9 +469,10 @@ def _redesign_rules(dark: bool, p: dict, pg: dict, tab_bg: str, tab_text: str, s
         _rule(".wl-kv small", f"display:block;font-size:12px;color:{p['muted']};font-weight:500"),
         _rule(".wl-kv .wl-good", "color:#3ddc84"), _rule(".wl-kv .wl-warm", "color:#ff8a6b"), _rule(".wl-kv .wl-cool", "color:#7cc4ff"),
         _rule(".wl-kvgrid", "display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:0 0 14px"),
-        _rule(".wl-hl", "display:grid;grid-template-columns:repeat(15,minmax(0,1fr))"),
+        _rule(".wl-hl", "display:grid;grid-template-columns:repeat(auto-fit,minmax(58px,1fr))"),
         _rule(".wl-hl>div", f"text-align:center;padding:4px 2px;font-size:13px;color:{p['muted']}"),
-        _rule(".wl-hl>div+div", f"border-left:1px solid {p['line']}77"),
+        _rule(".wl-hl>div", f"border-left:1px solid {p['line']}77"),
+        _rule(".wl-hl small", f"display:block;font-size:13px;font-weight:500;color:{p['muted']}"),
         _rule(".wl-hl b", f"display:block;font-size:14px;font-weight:700;color:{p['text']};margin-top:2px;white-space:nowrap"),
         _rule(".wl-bignum", "display:flex;align-items:center;gap:24px;padding:20px 26px;margin:0 0 14px;position:relative;overflow:hidden"),
         _rule(".wl-bignum .wl-bn", "font-size:64px;font-weight:800;letter-spacing:-2px;line-height:1"),
@@ -544,7 +545,7 @@ def _redesign_rules(dark: bool, p: dict, pg: dict, tab_bg: str, tab_text: str, s
         _rule("[data-testid='stLinkButton'] a", f"background:{p['card']} !important;color:{p['text']} !important;"
                                                 f"border:1px solid {soft} !important;border-radius:{RADIUS['sm']}px !important"),
         _rule("[data-testid='stLinkButton'] a *", f"color:{p['text']} !important"),
-        "@media (max-width:900px){.wl-hl{grid-template-columns:repeat(8,minmax(0,1fr))}.wl-hl>div:nth-child(n+9){display:none}"
+        "@media (max-width:900px){"
         ".wl-bignum{flex-wrap:wrap}.wl-bignum .wl-div{display:none}}",
         "@media (max-width:900px){.wl-row{grid-template-columns:70px 32px minmax(0,1fr) auto}.wl-row .wl-rwhere{display:none}"
         ".wl-cmprows>div{grid-template-columns:1fr 1fr 1fr}.wl-cmprows .wl-sp{display:none}"

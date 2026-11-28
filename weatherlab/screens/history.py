@@ -341,7 +341,7 @@ def _range_top(db, rows: list, n, metric: bool, dark: bool) -> None:
     cells = []
     for d, x in shown:
         hi, lo = x.get("tempf_max"), x.get("tempf_min")
-        temps = (f"{units.convert('tempf', hi, metric):.0f}° / {units.convert('tempf', lo, metric):.0f}°"
+        temps = (f"{units.convert('tempf', hi, metric):.0f}°<small>{units.convert('tempf', lo, metric):.0f}°</small>"
                  if hi is not None and lo is not None else "--")
         cells.append(f'<div>{d:%b} {d.day}<br>{wx_icons.now_icon(_day_kind(x), 34, inline=True)}<b>{temps}</b></div>')
     st.markdown('<div class="wl-panel wl-outlook"><div style="display:flex;justify-content:space-between;align-items:baseline">'
